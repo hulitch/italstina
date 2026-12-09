@@ -1,0 +1,9 @@
+{
+  "name": "italstina-auto",
+  "version": "0.2.1",
+  "private": true,
+  "type": "module",
+  "description": "Česká PWA pro hlasové procvičování italštiny",
+  "scripts": { "start": "node scripts/serve.mjs", "test": "node --test", "check": "node scripts/check.mjs" },
+  "engines": { "node": ">=20" }
+}

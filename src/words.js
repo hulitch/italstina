@@ -1,0 +1,22 @@
+export const words = [
+  { cs: 'ahoj', it: 'ciao' },
+  { cs: 'děkuji', it: 'grazie' },
+  { cs: 'prosím', it: 'per favore', accepts: ['per piacere'] },
+  { cs: 'dobrý den', it: 'buongiorno', accepts: ['buon giorno'] },
+  { cs: 'dobrý večer', it: 'buonasera', accepts: ['buona sera'] },
+  { cs: 'na shledanou', it: 'arrivederci' },
+  { cs: 'ano', it: 'sì' },
+  { cs: 'ne', it: 'no' },
+  { cs: 'voda', it: 'acqua', accepts: ["l’acqua"] },
+  { cs: 'chléb', it: 'pane', accepts: ['il pane'] },
+  { cs: 'káva', it: 'caffè', accepts: ['il caffè', 'un caffè'] },
+  { cs: 'mléko', it: 'latte', accepts: ['il latte'] },
+  { cs: 'jablko', it: 'mela', accepts: ['la mela', 'una mela'] },
+  { cs: 'dům', it: 'casa', accepts: ['la casa', 'una casa'] },
+  { cs: 'škola', it: 'scuola', accepts: ['la scuola'] },
+  { cs: 'kniha', it: 'libro', accepts: ['il libro', 'un libro'] },
+  { cs: 'pes', it: 'cane', accepts: ['il cane', 'un cane'] },
+  { cs: 'kočka', it: 'gatto', accepts: ['il gatto', 'un gatto', 'gatta', 'la gatta'] },
+  { cs: 'dobrou noc', it: 'buonanotte', accepts: ['buona notte'] },
+  { cs: 'jak se máš', it: 'come stai', accepts: ['come stai tu'] }
+];

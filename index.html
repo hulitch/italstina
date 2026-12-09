@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#124b42">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Italština">
+  <meta name="description" content="Procvičujte italská slovíčka a fráze hlasem. Prototyp režimu AUTO.">
+  <title>Italština · Hlasová výuka</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./src/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#lesson">Přejít k výuce</a>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Italština, úvod"><span class="brand-icon" aria-hidden="true">it<span>•</span></span>Italština</a>
+    <span class="prototype">PROTOTYP <span>01</span></span>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <div><p class="eyebrow">MALÝ KROK. NOVÁ SLOVA.</p><h1 id="page-title">Italština začíná<br>jedním <em>ciao.</em></h1>
+      <p class="lead">Poslouchejte, odpovídejte a nechte výuku plynout.<br class="desktop-break"> Dvacet každodenních výrazů. Jen váš hlas.</p></div>
+      <div class="intro-note"><span class="flag" aria-hidden="true"><i></i><i></i><i></i></span><span>ČEŠTINA <span aria-hidden="true">/</span> ITALŠTINA<br><strong>Vaše první konverzace</strong></span></div>
+    </section>
+    <div class="workspace">
+      <section id="lesson" class="lesson-card" aria-labelledby="lesson-title">
+        <div class="card-head"><div><span class="mode">AUTO</span><span class="muted">Hlasový režim</span></div><span id="position">20 výrazů</span></div>
+        <progress id="progress" max="20" value="0" aria-label="Počet procvičených výrazů"></progress>
+        <div class="lesson-body">
+          <div class="orb" id="orb" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><rect x="18" y="7" width="12" height="23" rx="6" stroke="currentColor" stroke-width="2.5"/><path d="M12 24a12 12 0 0 0 24 0M24 36v6m-7 0h14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></div>
+          <p class="eyebrow" id="phase">CHVILKA PRO VAŠI ITALŠTINU</p>
+          <h2 id="lesson-title">Připraveno, až budete vy.</h2>
+          <p id="status" class="status" role="status" aria-live="polite">Klepněte na Spustit výuku a povolte mikrofon.</p>
+          <div class="response"><p id="heard">Váš přepis se objeví tady.</p><p id="feedback"></p></div>
+          <div id="issue" class="notice" role="alert" hidden></div>
+          <div class="controls">
+            <button id="start" class="primary">Spustit výuku <span aria-hidden="true">▶</span></button>
+            <button id="resume" class="primary" hidden>Pokračovat</button>
+            <button id="pause" class="secondary" hidden>Pauza</button>
+            <button id="stop" class="text-button" hidden>Ukončit výuku</button>
+          </div>
+          <p class="mic-note" id="mic-note">Mikrofon je vypnutý</p>
+        </div>
+        <div class="card-foot"><span id="wake-status">Displej: výuka neběží</span><span id="connection">Online</span></div>
+      </section>
+      <aside class="guide">
+        <div class="guide-heading"><span class="small-icon" aria-hidden="true">“</span><h2>Jak spolu budeme mluvit</h2></div>
+        <ol class="steps">
+          <li><span>1</span><div><h3>Poslechněte si otázku</h3><p>Nejprve uslyšíte české slovíčko.</p></div></li>
+          <li><span>2</span><div><h3>Odpovězte italsky</h3><p>Hned po slovíčku se zapne mikrofon. Na odpověď máte až 8 sekund.</p></div></li>
+          <li><span>3</span><div><h3>Plynule dál</h3><p>Správně? Další slovíčko. Chyba nebo „Nevím“? Uslyšíte překlad a stejnou otázku znovu.</p></div></li>
+        </ol>
+        <div class="commands"><h3>Hlasové příkazy</h3><dl><div><dt>„Nevím“</dt><dd>Překlad a stejná otázka znovu</dd></div><div><dt>„Zopakuj otázku“</dt><dd>Ještě jednou, beze změny</dd></div><div><dt>„Pauza“</dt><dd>Zastaví otázky, poslouchá česky</dd></div><div><dt>„Pokračovat“</dt><dd>Vrátí vás k aktuální otázce</dd></div><div><dt>„Ukončit výuku“</dt><dd>Vypne výuku i mikrofon</dd></div></dl></div>
+        <p class="guide-note">Během odpovědi se poslouchá italsky, takže české příkazy nemusí prohlížeč zachytit. Pauza a ukončení jsou vždy dostupné tlačítkem. V pauze se poslouchá česky. Krátký tón oznámí zapnutí mikrofonu, pokud jej prohlížeč dovolí.</p>
+      </aside>
+    </div>
+    <section class="tools-section" aria-labelledby="tools-title">
+      <div class="section-heading"><div><p class="eyebrow">PŘIPRAVENO PRO IPHONE</p><h2 id="tools-title">Ať je všechno dobře slyšet.</h2></div><span class="version">AUTO / v0.2.1</span></div>
+      <details id="diagnostics" class="panel">
+        <summary><span><strong>Diagnostika hlasu</strong><small>Hlasy, mikrofon, jazyky a automatický restart</small></span><span aria-hidden="true">+</span></summary>
+        <div class="panel-content">
+          <p>Nejprve otestujte češtinu a italštinu samostatně. Sekvenční test pak spustí mikrofon třikrát bez dalšího dotyku. Testy ukončí rozehranou výuku.</p>
+          <dl id="capabilities" class="capabilities"></dl>
+          <div class="voice-settings"><label>Český hlas<select id="voice-cs"><option value="">Automatický výběr</option></select></label><label>Italský hlas<select id="voice-it"><option value="">Automatický výběr</option></select></label></div>
+          <p id="voice-warning" class="muted"></p>
+          <p id="voice-save-status" class="muted" role="status"></p>
+          <div class="test-buttons"><button class="secondary" data-test="tts-cs">Přehrát češtinu</button><button class="secondary" data-test="tts-it">Přehrát italštinu</button><button class="secondary" data-test="stt-cs">Poslech češtiny</button><button class="secondary" data-test="stt-it">Poslech italštiny</button><button class="secondary" data-test="sequence">Test přepínání CS → IT → CS</button><button class="text-button" id="cancel-test" disabled>Zastavit test</button></div>
+          <p id="test-status" class="test-status" role="status">Žádný test neběží.</p>
+          <p class="muted">Přepis ani zvuk sami nikam neodesíláme. Systémová hlasová služba může zpracovávat zvuk na serverech poskytovatele a vyžadovat internet. Záznam níže zůstává pouze v paměti této stránky; export obsahuje rozpoznané výroky.</p>
+          <div class="log-actions"><button id="export" class="secondary">Stáhnout diagnostiku</button><button id="clear-log" class="text-button">Vymazat záznam</button></div>
+          <pre id="log" aria-label="Záznam diagnostiky">Čekám na události…</pre>
+        </div>
+      </details>
+      <details class="panel"><summary><span><strong>Na plochu iPhonu</strong><small>Výuka na jedno klepnutí</small></span><span aria-hidden="true">+</span></summary><div class="panel-content"><p>Na HTTPS adrese otevřete aplikaci v Safari. V nabídce Sdílet zvolte <strong>Přidat na plochu</strong>; pokud se zobrazí volba Otevřít jako webovou aplikaci, zapněte ji.</p><p>Výuka potřebuje otevřenou aplikaci v popředí. Po zamknutí telefonu, přepnutí aplikace nebo hovoru klepněte na Pokračovat. Displej se pokusíme udržet aktivní, pokud to systém dovolí.</p><p>Offline se po prvním načtení otevře rozhraní a slovíčka. Dostupnost hlasové služby offline záleží na systému. Pokud mikrofon z plochy nefunguje, zkuste stejnou adresu přímo v Safari.</p><p id="sw-status" role="status">Kontroluji offline mezipaměť…</p></div></details>
+      <details class="panel"><summary><span><strong>Co dnes procvičíme</strong><small>20 slovíček a krátkých frází</small></span><span aria-hidden="true">+</span></summary><div class="panel-content"><dl id="word-list" class="word-list"></dl></div></details>
+    </section>
+    <footer><span class="brand-footer">Italština <span aria-hidden="true">•</span> každý den o slovo blíž.</span><span>Bez účtu. Bez předplatného.</span></footer>
+  </main>
+  <noscript>Pro hlasovou výuku zapněte JavaScript v prohlížeči.</noscript>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Italština",
+  "short_name": "Italština",
+  "description": "Hlasové procvičování italských slovíček a frází",
+  "lang": "cs",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f5",
+  "theme_color": "#124b42",
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
